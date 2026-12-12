@@ -44,3 +44,6 @@ next-env.d.ts
 
 # supabase
 supabase/.temp/
+
+# platform local data (uploads, credenciales de Baileys)
+/.data/
